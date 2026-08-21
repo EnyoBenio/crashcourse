@@ -13,18 +13,10 @@ int main(void)
     int mutiplikation = num1 * num2;
     int differenz;
 
-    if (num1 < num2)
-    {
-        differenz = num2 - num1;
-    }
-    else
-    {
-        differenz = num1 - num2;
-    }
-
     if (num2 == 0)
     {
         printf("division = nicht möglich");
+        printf("rest = nicht möglich");
     }
     else
     {
@@ -44,10 +36,12 @@ int main(void)
     if (num1 < num2)
     {
         printf("\nNummer1 ist kleiner als Nummer2");
+        differenz = num2 - num1;
     }
     if (num1 > num2)
     {
         printf("\nNummer1 ist grösser Nummer2");
+        differenz = num1 - num2;
     }
 
     return 0;

@@ -233,7 +233,7 @@ Gleitkommazahlen sollen wegen Rundungsfehlern normalerweise nicht mit `==` vergl
 
 ### Praxis 11 - Gültiges Dreieck
 
-Lies drei positive Seitenlängen als `double`. Ein Dreieck ist möglich, wenn jede Seite kleiner als die Summe der beiden anderen Seiten ist. Gib bei einem gültigen Dreieck den Umfang aus, sonst eine Fehlermeldung.
+Lies drei **positive** Seitenlängen als `double`. Ein Dreieck ist möglich, wenn jede Seite kleiner als die Summe der beiden anderen Seiten ist. Gib bei einem gültigen Dreieck den **Umfang** aus, sonst eine **Fehlermeldung**.
 
 Teste mindestens: `3 4 5`, `1 2 3`, `-1 2 2`.
 
